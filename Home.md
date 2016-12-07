@@ -1,37 +1,37 @@
-Welcome to the onepay wiki!
+Welcome to the onepay wiki!<br>
 
-install tutrial aws ec2 amazon linux
+install tutrial aws ec2 amazon linux<br>
 
-lamp enviromnt complete!
+lamp enviromnt complete!<br>
 
-//phalcon install
-1. sudo yum install php56-devel pcre-devel gcc make git 
-2. git clone git://github.com/phalcon/cphalcon.git 
-3.cd cphalcon/build 
-4.sudo ./install 
-5.sudo vim /etc/php.d/phalcon.ini 
-````extension=phalcon.so ````
+//phalcon install<br>
+1. sudo yum install php56-devel pcre-devel gcc make git <br>
+2. git clone git://github.com/phalcon/cphalcon.git <br>
+3.cd cphalcon/build <br>
+4.sudo ./install <br>
+5.sudo vim /etc/php.d/phalcon.ini <br>
+````extension=phalcon.so ````<br>
 
-//apache restart
-1. sudo apachectl restart
+//apache restart<br>
+1. sudo apachectl restart<br>
 
-//phalcon devtool install
-1. git clone git://github.com/phalcon/phalcon-devtools.git
-2. sudo mv phalcon-devtools /usr/local/src
-3. cd /usr/local/src/phalcon-devtools
-4. . ./phalcon.sh 
-5. export PTOOLSPATH=/usr/local/src/phalcon-devtools/
-6. export PATH=$PATH:/usr/local/src/phalcon-devtools
+//phalcon devtool install<br>
+1. git clone git://github.com/phalcon/phalcon-devtools.git<br>
+2. sudo mv phalcon-devtools /usr/local/src<br>
+3. cd /usr/local/src/phalcon-devtools<br>
+4. . ./phalcon.sh <br>
+5. export PTOOLSPATH=/usr/local/src/phalcon-devtools/<br>
+6. export PATH=$PATH:/usr/local/src/phalcon-devtools<br>
 
-//create pro 
-1. cd /var/www/
-2. phalcon project onepay simple
+//create pro <br>
+1. cd /var/www/<br>
+2. phalcon project onepay simple<br>
 
-//cache permission change
-1. chmod -R 777 onepay/cache
+//cache permission change<br>
+1. chmod -R 777 onepay/cache<br>
 
 
 
-very rough introduction! please contact me!
+very rough introduction! please contact me!<br>
 
-mail : kodai.masuda@gmail.com
+mail : kodai.masuda@gmail.com<br>
